@@ -7,8 +7,8 @@ test('Verify login with valid credentials', async ({ page }) => {
   await page.getByRole('textbox', { name: 'Password' }).click();
   await page.getByRole('textbox', { name: 'Password' }).fill('admin123');
   await page.getByRole('button', { name: 'Login' }).click();
+  
   await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();
-  await page.getByText('Time at Work').click();
+  await page.getByText('Time at Work').click()
   await page.getByText('My Actions (12) Leave').click();
 });
