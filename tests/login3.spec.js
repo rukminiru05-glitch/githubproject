@@ -10,3 +10,4 @@ test('test', async ({ page }) => {
   await page.getByRole('textbox', { name: 'Password' }).fill('admin123');
   await page.getByRole('button', { name: 'Login' }).click();
   await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index');
+});
